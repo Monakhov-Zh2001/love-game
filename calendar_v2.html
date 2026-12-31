@@ -169,3 +169,6 @@ const button=document.createElement('button');button.id='loveAudioToggle';button
 })();
 </script>
 <style>body:not([data-screen=shop]) #roomStylePanel{display:none!important}body[data-screen=shop]:not([data-shop=interior]) #roomStylePanel{display:none!important}#story #hud{top:calc(env(safe-area-inset-top,0px) + 10px)!important}#interiorShortcut{top:calc(env(safe-area-inset-top,0px) + 76px)!important}#tabs{padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))!important}</style>
+
+<style>#tabs{padding-bottom:7px!important}#elfNameBadge{bottom:calc(var(--love-nav-clearance, 120px) + 10px)!important;max-width:90vw;overflow:hidden;text-overflow:ellipsis;box-sizing:border-box}</style>
+<script>(function(){const nav=document.getElementById('tabs');if(!nav)return;function place(){const r=nav.getBoundingClientRect();if(r.height>0)document.documentElement.style.setProperty('--love-nav-clearance',Math.ceil(window.innerHeight-r.top)+'px')}if(window.ResizeObserver)new ResizeObserver(place).observe(nav);window.addEventListener('resize',place);window.addEventListener('pageshow',place);document.addEventListener('click',()=>requestAnimationFrame(place));requestAnimationFrame(place)})();</script>
